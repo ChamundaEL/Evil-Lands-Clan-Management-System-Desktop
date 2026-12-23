@@ -68,9 +68,9 @@ Exports & backups written to the app folder:
 
 ## 📥 Releases & Downloads
 
-- **GitHub Releases Page:** [Evil-Lands-Clan-Ledger-PC Releases](https://github.com/Evil-Lands-Clan-Management-System-Desktop/releases) *(verify repo owner/path before publishing)*
-- **Windows Executable:** `EvilLandsClanLedger.exe` (attached to the release, or inside the release `.zip`)
-- **Source Code:** `Evil-Lands-Clan-Ledger-PC.py` (included in the release tag / repo)
+- **GitHub Releases Page:** [Evil Lands Clan Ledger v1.0 (PC)](https://github.com/ChamundaEL/Evil-Lands-Clan-Management-System-Desktop/releases)
+- **Windows Executable:** `EvilLandsClanLedger.exe` (attached to the `v1.0` release)
+- **Source Code:** `Evil-Lands-Clan-Ledger-PC.py` (attached to the `v1.0` release assets)
 
 ---
 
