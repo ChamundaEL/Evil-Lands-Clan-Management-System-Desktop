@@ -77,6 +77,7 @@ Exports & backups written to the app folder:
 ## 📝 Notes
 
 - Run the `.exe` from its dedicated folder so `clan_data.db` and `clan_logs.db` stay alongside it.
+- UI labels and code strings mix English and Hinglish (e.g., *Yoddha*, *Darj*, *Prant*, *Wapas*).
 - Use **Settings & Logs → 💾 Backup** before bulk edits or upgrades.
 - Unofficial fan-made desktop tool (2026 ChamundaEL | CC0 1.0 Universal).
 - Looking for the Android version of this program? Head over to https://github.com/ChamundaEL/Evil-Lands-Clan-Ledger.
