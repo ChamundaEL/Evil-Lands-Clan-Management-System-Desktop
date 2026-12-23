@@ -3,6 +3,14 @@ I built **Evil Lands Clan Ledger** (`Evil-Lands-Clan-Ledger-PC.py`), a dark-medi
 
 ---
 
+## 📸 Preview
+
+| Citadel | Quick Register | Citadel Settings |
+| :---: | :---: | :---: |
+| ![Citadel](assets/citadel-preview.png) | ![Quick Register](assets/quick-register.png) | ![Citadel Settings](assets/citadel-settings.png) |
+
+---
+
 ## 📦 Installation & Setup
 
 1. **Download** the release package from the **Releases** section below.
